@@ -17,7 +17,7 @@ class ScoreInputTests(unittest.TestCase):
         self.file = Path(directory.name) / "scores.csv"
 
     def test_append_preserves_last_record(self):
-        for ending in (b"", b"\n", b"\r", b"\r\n"):
+        for ending in (b"", b"\n", b"\r", b"\r\n", b"\n\n"):
             with self.subTest(ending=ending):
                 old = b'player,score\r\n"One, Alex",80' + ending
                 self.file.write_bytes(old)

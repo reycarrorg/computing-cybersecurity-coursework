@@ -78,6 +78,8 @@ def read_scores(path: Path) -> list[GolfScore]:
             if next(reader, None) != ["player", "score"]:
                 raise ValueError("score file must contain player and score columns")
             for row in reader:
+                if not row:  # Match the original DictReader on empty lines.
+                    continue
                 try:
                     player, score = row
                     entries.append(GolfScore(player, int(score)))
