@@ -24,3 +24,6 @@ jobs:
       - name: Test golf score tracker
         working-directory: courses/is-2053/projects/golf-score-tracker
         run: python -m unittest discover -p "test_*.py" -v
+      - name: Test IS 2053 post-course revisions
+        working-directory: courses/is-2053/revisions
+        run: python -m unittest discover -p "test_*.py" -v
