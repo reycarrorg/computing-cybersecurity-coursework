@@ -8,3 +8,9 @@ Included projects:
 - `projects/golf-score-tracker/`
 
 The weekly assignment notebooks are intentionally excluded because they carry a higher academic-integrity and answer-bank risk. No repository history was imported.
+
+## Post-course revisions
+
+[Run the revised programs](revisions/README.md) for stricter CSV validation, safe
+score appends and decimal input checks. The two imports under `projects/`
+retain the exact versions identified in the provenance manifest.
