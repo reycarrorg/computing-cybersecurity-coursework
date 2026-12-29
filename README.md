@@ -4,6 +4,12 @@ This public repository is a curated portfolio of my computing and cybersecurity 
 
 **Viewing only:** I have not granted an open-source or reuse license. See [Rights and attribution](RIGHTS_AND_ATTRIBUTION.md) before copying, modifying, redistributing, or using material from this repository. GitHub's platform terms still permit viewing and forking through GitHub.
 
+## How to review the portfolio
+
+Start with the two included IS 2053 programs to inspect concrete student-authored code. Use the course section READMEs for learning context and the provenance manifest for source attribution. A course listed here is not necessarily represented by published source code.
+
+This is a curated, viewing-only portfolio snapshot; no additional classroom material or permission to reuse it was established by this documentation refresh.
+
 ## Included projects
 
 - IS 2053: Retail Discount Calculator (portfolio refactor)
