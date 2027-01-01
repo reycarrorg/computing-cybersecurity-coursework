@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="docs/branding/concepts/a.png" width="112" height="112" alt="Computing and Cybersecurity Coursework · Second edition">
   <h1>Computing and Cybersecurity Coursework</h1>
   <p><strong>Explore two programming projects and the course context behind them.</strong></p>
   <p>Student portfolio · Selected source · Viewing only</p>
