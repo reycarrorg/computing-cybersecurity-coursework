@@ -1,4 +1,21 @@
-# Computing and Cybersecurity Coursework
+<div align="center">
+  <h1>Computing and Cybersecurity Coursework</h1>
+  <p><strong>Explore two programming projects and the course context behind them.</strong></p>
+  <p>Student portfolio · Selected source · Viewing only</p>
+  <p><a href="#reading-path">Reading path</a> · <a href="#included-projects">Included projects</a> · <a href="#course-sections">Course sections</a> · <a href="#intentionally-excluded">Intentionally excluded</a></p>
+</div>
+
+## Reading path
+
+| To explore | Start here | What to compare |
+| --- | --- | --- |
+| Retail Discount Calculator | [Programming I](courses/is-2053/README.md) | How the revised program handles decimal inputs and validation. |
+| Golf Score Tracker | [Post-course revisions](courses/is-2053/revisions/README.md) | How a score gets appended and what happens when CSV data is malformed. |
+| Project history | [Source manifest](docs/provenance/source-manifest.csv) | Which files came from the recorded source and which changes came later. |
+
+The two original imports remain under `courses/is-2053/projects/`. Use the instructions in the revisions folder when reviewing the later work. The other course pages provide context for topics such as networks and information assurance.
+
+### Publication scope
 
 This public repository is a curated portfolio of my computing and cybersecurity coursework. It contains selected student-authored projects and course summaries, not a complete academic archive or an answer bank. Some original assignments, classroom materials, and personal records are intentionally absent even when their subjects are described here.
 
